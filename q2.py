@@ -5,5 +5,5 @@ d = False + 9
 
 print("a is", a)
 print("b is", b)
-print("c is", c)
-print("d is", d)
+print("c:", c)
+print("d:", d)
