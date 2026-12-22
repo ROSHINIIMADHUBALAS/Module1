@@ -11,8 +11,23 @@ To write a Python program to check whether the given number is **even** or **odd
    - Else, print `"ODD"`.
 4. End the program.
 
-## 🧾 Program
+## Program
+```
+a = int(input("Enter a number: "))
+ 
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
 
+```
 ## Output
+```
+Enter a number: 10
+EVEN
 
+Enter an integer: -3
+ODD
+```
 ## Result
+The program correctly identifies positive and negative integers as even or odd.
